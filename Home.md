@@ -3,46 +3,46 @@
 This document outlines the recommended structure for the MUXI documentation website.
 
 ## 1. Getting Started
-- [x] [Introduction & Overview](overview.md)
-- [x] [Quick Start Guide](quickstart.md)
-- [x] [Architecture Overview](architecture.md)
+- [x] [Introduction & Overview](overview)
+- [x] [Quick Start Guide](quickstart)
+- [x] [Architecture Overview](architecture)
 - [ ] Installation & Setup
 
 ## 2. Core Concepts
 - **Agents & Orchestration**
-  - [x] [Agent Guide](agent.md)
-  - [x] [Orchestrator Documentation](orchestrator.md)
-  - [x] [Agents vs Tools](agents_vs_tools.md)
+  - [x] [Agent Guide](agent)
+  - [x] [Orchestrator Documentation](orchestrator)
+  - [x] [Agents vs Tools](agents_vs_tools)
 - **Memory**
-  - [x] [Memory Overview](memory.md)
+  - [x] [Memory Overview](memory)
   - [ ] Memory Types (Buffer, Long-term, Memobase)
   - [ ] Multi-User Memory Management
 - **Tools**
-  - [x] [Tool Overview](tools.md)
+  - [x] [Tool Overview](tools)
   - [ ] Creating Custom Tools
-  - [x] [Tools vs MCP](tools_vs_mcp.md)
+  - [x] [Tools vs MCP](tools_vs_mcp)
 - **MCP**
-  - [x] [MCP Guide](mcp.md)
+  - [x] [MCP Guide](mcp)
   - [ ] LLM Provider Integration
 
 ## 3. User Interfaces
 - **Command Line Interface**
-  - [x] [CLI Documentation](cli.md)
+  - [x] [CLI Documentation](cli)
   - [ ] Commands Reference
   - [ ] Chat Sessions
   - [ ] Server Management
 - **Web Dashboard**
-  - [x] [Dashboard Documentation](webapp.md)
+  - [x] [Dashboard Documentation](webapp)
   - [ ] Features & Navigation
   - [ ] Agent Management
   - [ ] Chat Interface
 - **REST API**
-  - [x] [API Documentation](api.md)
+  - [x] [API Documentation](api)
   - [ ] Endpoints Reference
   - [ ] Authentication
   - [ ] Error Handling
 - **WebSocket Interface**
-  - [x] [WebSocket Documentation](websocket.md)
+  - [x] [WebSocket Documentation](websocket)
   - [ ] Real-time Communication
   - [ ] Message Types
   - [ ] Connection Management
@@ -64,7 +64,7 @@ This document outlines the recommended structure for the MUXI documentation webs
 - [ ] Troubleshooting Guide
 
 ## 6. Resources
-- [x] [Contributing to MUXI](contributing.md)
-- [x] [Roadmap](roadmap.md)
+- [x] [Contributing to MUXI](contributing)
+- [x] [Roadmap](roadmap)
 - [ ] License Information
 - [ ] Example Projects

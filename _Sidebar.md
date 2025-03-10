@@ -11,7 +11,7 @@
   - [Agents vs Tools](agents_vs_tools.md)
 - **Memory**
   - [Memory Overview](memory.md)
-  - Memory Types (Buffer, Long-term, Memobase) 
+  - Memory Types
   - Multi-User Memory Management 
 - **Tools**
   - [Tool Overview](tools.md)

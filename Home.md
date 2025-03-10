@@ -1,3 +1,5 @@
+# MUXI Framework Wiki
+
 This document outlines the recommended structure for the MUXI documentation website.
 
 ## 1. Getting Started

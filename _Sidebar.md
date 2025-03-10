@@ -1,44 +1,44 @@
 ## 1. Getting Started
-- [Introduction & Overview](overview.md)
-- [Quick Start Guide](quickstart.md)
-- [Architecture Overview](architecture.md)
+- [Introduction & Overview](overview)
+- [Quick Start Guide](quickstart)
+- [Architecture Overview](architecture)
 - Installation & Setup 
 
 ## 2. Core Concepts
 - **Agents & Orchestration**
-  - [Agent Guide](agent.md)
-  - [Orchestrator Documentation](orchestrator.md)
-  - [Agents vs Tools](agents_vs_tools.md)
+  - [Agent Guide](agent)
+  - [Orchestrator Documentation](orchestrator)
+  - [Agents vs Tools](agents_vs_tools)
 - **Memory**
-  - [Memory Overview](memory.md)
+  - [Memory Overview](memory)
   - Memory Types
   - Multi-User Memory Management 
 - **Tools**
-  - [Tool Overview](tools.md)
+  - [Tool Overview](tools)
   - Creating Custom Tools 
-  - [Tools vs MCP](tools_vs_mcp.md)
+  - [Tools vs MCP](tools_vs_mcp)
 - **MCP**
-  - [MCP Guide](mcp.md)
+  - [MCP Guide](mcp)
   - LLM Provider Integration 
 
 ## 3. User Interfaces
 - **Command Line Interface**
-  - [CLI Documentation](cli.md)
+  - [CLI Documentation](cli)
   - Commands Reference 
   - Chat Sessions 
   - Server Management 
 - **Web Dashboard**
-  - [Dashboard Documentation](webapp.md)
+  - [Dashboard Documentation](webapp)
   - Features & Navigation 
   - Agent Management 
   - Chat Interface 
 - **REST API**
-  - [API Documentation](api.md)
+  - [API Documentation](api)
   - Endpoints Reference 
   - Authentication 
   - Error Handling 
 - **WebSocket Interface**
-  - [WebSocket Documentation](websocket.md)
+  - [WebSocket Documentation](websocket)
   - Real-time Communication 
   - Message Types 
   - Connection Management 
@@ -60,7 +60,7 @@
 - Troubleshooting Guide 
 
 ## 6. Resources
-- [Contributing to MUXI](contributing.md)
-- [Roadmap](roadmap.md)
+- [Contributing to MUXI](contributing)
+- [Roadmap](roadmap)
 - License Information 
 - Example Projects 
